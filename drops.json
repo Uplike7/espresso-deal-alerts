@@ -1,6 +1,36 @@
 {
- "generated_at": "2026-11-29T02:14:01.810891Z",
+ "generated_at": "2026-11-29T10:37:15.552940Z",
  "drops": [
+  {
+   "slug": "breville-bambino-plus-espresso-machine",
+   "title": "Breville Bambino Plus Espresso Machine",
+   "retailer": "Seattle Coffee Gear",
+   "retailer_url": "https://www.seattlecoffeegear.com/products/breville-the-bambino-plus-espresso-machine",
+   "old_price": 499.95,
+   "new_price": 399.95,
+   "currency": "USD",
+   "dropped_on": "2026-11-29"
+  },
+  {
+   "slug": "breville-bambino-espresso-machine",
+   "title": "Breville Bambino Espresso Machine",
+   "retailer": "Seattle Coffee Gear",
+   "retailer_url": "https://www.seattlecoffeegear.com/products/breville-bambino-espresso-machine",
+   "old_price": 299.95,
+   "new_price": 249.95,
+   "currency": "USD",
+   "dropped_on": "2026-11-29"
+  },
+  {
+   "slug": "breville-barista-touch-impress-espresso-machine",
+   "title": "Breville Barista Touch Impress Espresso Machine",
+   "retailer": "Seattle Coffee Gear",
+   "retailer_url": "https://www.seattlecoffeegear.com/products/breville-barista-touch-impress-espresso-machines",
+   "old_price": 1499.95,
+   "new_price": 1199.95,
+   "currency": "USD",
+   "dropped_on": "2026-11-29"
+  },
   {
    "slug": "philips-3200-series-fully-automatic-espresso-machine-lattego-milk-frother-5-coff",
    "title": "Philips 3200 Series Fully Automatic Espresso Machine, LatteGo Milk Frother, 5 Coffee Varieties, Intuitive Touch Display, 100% Ceramic Grinder, AquaClean Filter, My Coffee Choice, Black (EP3241/54)",
@@ -88,36 +118,6 @@
    "retailer_url": "https://www.idrinkcoffee.com/products/caye-smart-x-super-automatic-espresso-machine-white",
    "old_price": 25995.0,
    "new_price": 22095.75,
-   "currency": "CAD",
-   "dropped_on": "2026-11-24"
-  },
-  {
-   "slug": "eureka-mignon-filtro-burr-grinder-matte-black",
-   "title": "Eureka Mignon Filtro Burr Grinder - Matte Black",
-   "retailer": "iDrinkCoffee",
-   "retailer_url": "https://www.idrinkcoffee.com/products/eureka-mignon-filtro-burr-grinder-matte-black",
-   "old_price": 259.0,
-   "new_price": 207.2,
-   "currency": "CAD",
-   "dropped_on": "2026-11-24"
-  },
-  {
-   "slug": "mazzer-kony-g-grind-by-weight-grinder-white",
-   "title": "Mazzer Kony G (Grind By Weight) Grinder - White",
-   "retailer": "iDrinkCoffee",
-   "retailer_url": "https://www.idrinkcoffee.com/products/mazzer-kony-g-grind-by-weight-grinder-white",
-   "old_price": 5495.0,
-   "new_price": 4670.75,
-   "currency": "CAD",
-   "dropped_on": "2026-11-24"
-  },
-  {
-   "slug": "mazzer-super-jolly-g-grind-by-weight-grinder-matte-black",
-   "title": "Mazzer Super Jolly G (Grind By Weight) Grinder - Matte Black",
-   "retailer": "iDrinkCoffee",
-   "retailer_url": "https://www.idrinkcoffee.com/products/mazzer-super-jolly-g-grind-by-weight-grinder-matte-black",
-   "old_price": 3945.0,
-   "new_price": 3353.25,
    "currency": "CAD",
    "dropped_on": "2026-11-24"
   }

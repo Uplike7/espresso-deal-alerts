@@ -6,7 +6,10 @@
   "baratza-sette-270-espresso-grinder|399.95|319.05|2026-11-24",
   "baratza-sette-270wi-espresso-grinder|599.95|479.95|2026-11-24",
   "baratza-sette-30-espresso-grinder|299.95|239.05|2026-11-24",
+  "breville-bambino-espresso-machine|299.95|249.95|2026-11-29",
+  "breville-bambino-plus-espresso-machine|499.95|399.95|2026-11-29",
   "breville-barista-express-espresso-machine|699.95|499.95|2026-11-22",
+  "breville-barista-touch-impress-espresso-machine|1499.95|1199.95|2026-11-29",
   "breville-bes870xl-barista-express|699.95|499.95|2026-11-24",
   "breville-bes880bss-the-barista-touch|999.95|799.95|2026-11-24",
   "breville-the-dual-boiler-bes920-espresso-machine|2399.99|1849.99|2026-11-18",
@@ -52,5 +55,5 @@
  ],
  "seeded_at": "2026-10-26T19:20:20.732962Z",
  "targets_sent": [],
- "last_alert_at": "2026-11-28T13:11:49.478319Z"
+ "last_alert_at": "2026-11-29T10:37:15.616772Z"
 }
