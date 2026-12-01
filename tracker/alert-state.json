@@ -10,8 +10,11 @@
   "breville-bambino-plus-espresso-machine|499.95|399.95|2026-11-29",
   "breville-barista-express-espresso-machine|699.95|499.95|2026-11-22",
   "breville-barista-touch-impress-espresso-machine|1499.95|1199.95|2026-11-29",
+  "breville-bes500bss-bambino-plus|499.95|399.95|2026-12-01",
   "breville-bes870xl-barista-express|699.95|499.95|2026-11-24",
+  "breville-bes876bss1bna1-barista-express-impress|799.95|649.95|2026-12-01",
   "breville-bes880bss-the-barista-touch|999.95|799.95|2026-11-24",
+  "breville-smart-grinder-pro|199.95|159.95|2026-12-01",
   "breville-the-dual-boiler-bes920-espresso-machine|2399.99|1849.99|2026-11-18",
   "breville-the-oracle-jet|1999.95|1799.95|2026-11-24",
   "bunn-36000-1189-cleaning-tablets-cafiza-100t|35.38|30.07|2026-11-24",
@@ -57,5 +60,5 @@
  ],
  "seeded_at": "2026-10-26T19:20:20.732962Z",
  "targets_sent": [],
- "last_alert_at": "2026-11-30T11:48:24.208645Z"
+ "last_alert_at": "2026-12-01T02:28:09.770132Z"
 }
