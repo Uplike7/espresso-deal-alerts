@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T02:26:05.852924Z",
+ "generated_at": "2026-12-06T12:07:51.501382Z",
  "drops": [
   {
    "slug": "philips-3200-series-fully-automatic-espresso-machine-lattego-milk-frother-5-coff",
@@ -70,36 +70,6 @@
    "new_price": 1995.0,
    "currency": "USD",
    "dropped_on": "2026-11-30"
-  },
-  {
-   "slug": "breville-bambino-plus-espresso-machine",
-   "title": "Breville Bambino Plus Espresso Machine",
-   "retailer": "Seattle Coffee Gear",
-   "retailer_url": "https://www.seattlecoffeegear.com/products/breville-the-bambino-plus-espresso-machine",
-   "old_price": 499.95,
-   "new_price": 399.95,
-   "currency": "USD",
-   "dropped_on": "2026-11-29"
-  },
-  {
-   "slug": "breville-bambino-espresso-machine",
-   "title": "Breville Bambino Espresso Machine",
-   "retailer": "Seattle Coffee Gear",
-   "retailer_url": "https://www.seattlecoffeegear.com/products/breville-bambino-espresso-machine",
-   "old_price": 299.95,
-   "new_price": 249.95,
-   "currency": "USD",
-   "dropped_on": "2026-11-29"
-  },
-  {
-   "slug": "breville-barista-touch-impress-espresso-machine",
-   "title": "Breville Barista Touch Impress Espresso Machine",
-   "retailer": "Seattle Coffee Gear",
-   "retailer_url": "https://www.seattlecoffeegear.com/products/breville-barista-touch-impress-espresso-machines",
-   "old_price": 1499.95,
-   "new_price": 1199.95,
-   "currency": "USD",
-   "dropped_on": "2026-11-29"
   }
  ]
 }
