@@ -1,6 +1,8 @@
 {
  "version": 1,
  "sent": [
+  "arkel-coast-espresso-machine|3199.0|2699.0|2026-12-08",
+  "arkel-tide-espresso-machine|4099.0|3499.0|2026-12-08",
   "baratza-encore-coffee-grinder|149.95|119.95|2026-11-24",
   "baratza-encore-esp-pro-coffee-and-espresso-grinder|299.95|239.05|2026-11-24",
   "baratza-sette-270-espresso-grinder|399.95|319.05|2026-11-24",
@@ -64,5 +66,5 @@
  ],
  "seeded_at": "2026-10-26T19:20:20.732962Z",
  "targets_sent": [],
- "last_alert_at": "2026-12-07T13:44:05.146034Z"
+ "last_alert_at": "2026-12-08T03:38:08.862403Z"
 }

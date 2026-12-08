@@ -1,6 +1,26 @@
 {
- "generated_at": "2026-12-07T13:44:05.087171Z",
+ "generated_at": "2026-12-08T03:38:08.801856Z",
  "drops": [
+  {
+   "slug": "arkel-coast-espresso-machine",
+   "title": "Arkel Coast Espresso Machine",
+   "retailer": "Whole Latte Love",
+   "retailer_url": "https://www.wholelattelove.com/products/arkel-coast-espresso-machine",
+   "old_price": 3199.0,
+   "new_price": 2699.0,
+   "currency": "USD",
+   "dropped_on": "2026-12-08"
+  },
+  {
+   "slug": "arkel-tide-espresso-machine",
+   "title": "Arkel Tide Espresso Machine",
+   "retailer": "Whole Latte Love",
+   "retailer_url": "https://www.wholelattelove.com/products/arkel-tide-espresso-machine",
+   "old_price": 4099.0,
+   "new_price": 3499.0,
+   "currency": "USD",
+   "dropped_on": "2026-12-08"
+  },
   {
    "slug": "ninja-luxe-caf-premier-3-in-1-espresso-machine-stainless-steel-es601",
    "title": "Ninja\u00ae Luxe Caf\u00e9 Premier 3-in-1 Espresso Machine, Stainless Steel, ES601",
@@ -38,26 +58,6 @@
    "retailer_url": "https://www.chriscoffee.com/products/lelit-bianca-v3-sale",
    "old_price": 2640.0,
    "new_price": 2600.0,
-   "currency": "USD",
-   "dropped_on": "2026-12-01"
-  },
-  {
-   "slug": "breville-bes500bss-bambino-plus",
-   "title": "Breville BES500BSS Bambino Plus",
-   "retailer": "Whole Latte Love",
-   "retailer_url": "https://www.wholelattelove.com/products/breville-bes500bss-bambino-plus",
-   "old_price": 499.95,
-   "new_price": 399.95,
-   "currency": "USD",
-   "dropped_on": "2026-12-01"
-  },
-  {
-   "slug": "breville-bes876bss1bna1-barista-express-impress",
-   "title": "Breville BES876BSS1BNA1 Barista Express Impress",
-   "retailer": "Whole Latte Love",
-   "retailer_url": "https://www.wholelattelove.com/products/breville-bes876bss1bna1-barista-express-impress",
-   "old_price": 799.95,
-   "new_price": 649.95,
    "currency": "USD",
    "dropped_on": "2026-12-01"
   }
