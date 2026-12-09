@@ -1,6 +1,26 @@
 {
- "generated_at": "2026-12-08T15:38:58.066931Z",
+ "generated_at": "2026-12-09T01:56:18.947901Z",
  "drops": [
+  {
+   "slug": "profitec-go-espresso-machine-clive-coffee",
+   "title": "Profitec GO Espresso Machine",
+   "retailer": "Clive Coffee",
+   "retailer_url": "https://clivecoffee.com/products/profitec-go-espresso-machine",
+   "old_price": 1199.0,
+   "new_price": 1099.0,
+   "currency": "USD",
+   "dropped_on": "2026-12-09"
+  },
+  {
+   "slug": "df64-gen-2-single-dose-coffee-grinder-official-seller-black-small",
+   "title": "DF64 Gen 2 Single Dose Coffee Grinder (Official Seller) (Black), Small",
+   "retailer": "Amazon",
+   "retailer_url": "https://www.amazon.com/dp/B0D962ZSCM",
+   "old_price": 389.0,
+   "new_price": 380.0,
+   "currency": "USD",
+   "dropped_on": "2026-12-09"
+  },
   {
    "slug": "arkel-coast-espresso-machine",
    "title": "Arkel Coast Espresso Machine",
@@ -50,16 +70,6 @@
    "new_price": 159.95,
    "currency": "USD",
    "dropped_on": "2026-12-03"
-  },
-  {
-   "slug": "lelit-bianca-v3-open-box-black",
-   "title": "Lelit Bianca V3 (Open Box - Black)",
-   "retailer": "Chris' Coffee",
-   "retailer_url": "https://www.chriscoffee.com/products/lelit-bianca-v3-sale",
-   "old_price": 2640.0,
-   "new_price": 2600.0,
-   "currency": "USD",
-   "dropped_on": "2026-12-01"
   }
  ]
 }
