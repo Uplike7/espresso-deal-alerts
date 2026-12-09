@@ -11,6 +11,7 @@
   "breville-bambino-espresso-machine|299.95|249.95|2026-11-29",
   "breville-bambino-plus-espresso-machine|499.95|399.95|2026-11-29",
   "breville-barista-express-espresso-machine|699.95|499.95|2026-11-22",
+  "breville-barista-touch-impress-espresso-machine|1199.95|999.95|2026-12-09",
   "breville-barista-touch-impress-espresso-machine|1499.95|1199.95|2026-11-29",
   "breville-bes500bss-bambino-plus|499.95|399.95|2026-12-01",
   "breville-bes870xl-barista-express|699.95|499.95|2026-11-24",
@@ -26,6 +27,7 @@
   "compak-i3-pro-black-open-box-sn-859192|1050.0|995.0|2026-11-13",
   "de-longhi-magnifica-start-automatic-espresso-machine-milk-frother-black|449.95|382.49|2026-11-30",
   "de-longhi-magnifica-start-automatic-espresso-machine-milk-frother-black|599.95|449.95|2026-11-12",
+  "de-longhi-magnifica-start-automatic-espresso-machine-milk-frother-black|599.95|584.36|2026-12-09",
   "delonghi-dedica-duo-ec890-espresso-machine|249.95|199.95|2026-11-15",
   "delonghi-la-specialista-arte-ec9155mb-espresso-machine|599.95|499.95|2026-11-26",
   "delonghi-magnifica-evo-ecam29043sb|749.95|499.95|2026-11-15",
@@ -68,5 +70,5 @@
  ],
  "seeded_at": "2026-10-26T19:20:20.732962Z",
  "targets_sent": [],
- "last_alert_at": "2026-12-09T01:56:19.014194Z"
+ "last_alert_at": "2026-12-09T15:01:03.977377Z"
 }

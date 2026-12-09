@@ -1,6 +1,26 @@
 {
- "generated_at": "2026-12-09T01:56:18.947901Z",
+ "generated_at": "2026-12-09T15:01:03.899121Z",
  "drops": [
+  {
+   "slug": "de-longhi-magnifica-start-automatic-espresso-machine-milk-frother-black",
+   "title": "De'Longhi Magnifica Start Automatic Espresso Machine, Milk Frother, Black",
+   "retailer": "Amazon",
+   "retailer_url": "https://www.amazon.com/dp/B0D96XT9BF",
+   "old_price": 599.95,
+   "new_price": 584.36,
+   "currency": "USD",
+   "dropped_on": "2026-12-09"
+  },
+  {
+   "slug": "breville-barista-touch-impress-espresso-machine",
+   "title": "Breville Barista Touch Impress Espresso Machine",
+   "retailer": "Seattle Coffee Gear",
+   "retailer_url": "https://www.seattlecoffeegear.com/products/breville-barista-touch-impress-espresso-machines",
+   "old_price": 1199.95,
+   "new_price": 999.95,
+   "currency": "USD",
+   "dropped_on": "2026-12-09"
+  },
   {
    "slug": "profitec-go-espresso-machine-clive-coffee",
    "title": "Profitec GO Espresso Machine",
