@@ -1,6 +1,36 @@
 {
- "generated_at": "2026-12-09T15:01:03.899121Z",
+ "generated_at": "2026-12-10T05:48:07.191595Z",
  "drops": [
+  {
+   "slug": "profitec-go-espresso-machine-whole-latte-love",
+   "title": "Profitec GO Espresso Machine",
+   "retailer": "Whole Latte Love",
+   "retailer_url": "https://www.wholelattelove.com/products/profitec-go-espresso-machine",
+   "old_price": 1199.0,
+   "new_price": 1099.0,
+   "currency": "USD",
+   "dropped_on": "2026-12-10"
+  },
+  {
+   "slug": "rancilio-silvia-pro-x-espresso-machine",
+   "title": "Rancilio Silvia Pro X Espresso Machine",
+   "retailer": "Seattle Coffee Gear",
+   "retailer_url": "https://www.seattlecoffeegear.com/products/rancilio-silvia-pro-x-espresso-machine",
+   "old_price": 2195.0,
+   "new_price": 1995.0,
+   "currency": "USD",
+   "dropped_on": "2026-12-10"
+  },
+  {
+   "slug": "ninja-luxe-caf-premier-3-in-1-espresso-machine-stainless-steel-es601",
+   "title": "Ninja\u00ae Luxe Caf\u00e9 Premier 3-in-1 Espresso Machine, Stainless Steel, ES601",
+   "retailer": "Amazon",
+   "retailer_url": "https://www.amazon.com/dp/B0D45PK5V4",
+   "old_price": 499.95,
+   "new_price": 499.0,
+   "currency": "USD",
+   "dropped_on": "2026-12-10"
+  },
   {
    "slug": "de-longhi-magnifica-start-automatic-espresso-machine-milk-frother-black",
    "title": "De'Longhi Magnifica Start Automatic Espresso Machine, Milk Frother, Black",
@@ -60,16 +90,6 @@
    "new_price": 3499.0,
    "currency": "USD",
    "dropped_on": "2026-12-08"
-  },
-  {
-   "slug": "ninja-luxe-caf-premier-3-in-1-espresso-machine-stainless-steel-es601",
-   "title": "Ninja\u00ae Luxe Caf\u00e9 Premier 3-in-1 Espresso Machine, Stainless Steel, ES601",
-   "retailer": "Amazon",
-   "retailer_url": "https://www.amazon.com/dp/B0D45PK5V4",
-   "old_price": 499.99,
-   "new_price": 499.95,
-   "currency": "USD",
-   "dropped_on": "2026-12-07"
   },
   {
    "slug": "philips-3200-series-fully-automatic-espresso-machine-lattego-milk-frother-5-coff",

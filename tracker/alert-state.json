@@ -53,6 +53,7 @@
   "mazzer-kony-g-grind-by-weight-grinder-white|5495.0|4670.75|2026-11-24",
   "mazzer-super-jolly-g-grind-by-weight-grinder-matte-black|3945.0|3353.25|2026-11-24",
   "ninja-luxe-caf-premier-3-in-1-espresso-machine-stainless-steel-es601|499.95|499.0|2026-11-24",
+  "ninja-luxe-caf-premier-3-in-1-espresso-machine-stainless-steel-es601|499.95|499.0|2026-12-10",
   "ninja-luxe-caf-premier-3-in-1-espresso-machine-stainless-steel-es601|499.99|499.95|2026-12-07",
   "ninja-luxe-caf-premier-3-in-1-espresso-machine-stainless-steel-es601|599.0|499.95|2026-11-22",
   "ninja-luxe-caf-premier-3-in-1-espresso-machine-stainless-steel-es601|599.0|574.88|2026-11-12",
@@ -65,10 +66,12 @@
   "philips-3200-series-fully-automatic-espresso-machine-lattego-milk-frother-5-coff|538.27|531.66|2026-11-27",
   "philips-3200-series-fully-automatic-espresso-machine-lattego-milk-frother-5-coff|593.0|529.0|2026-12-05",
   "profitec-go-espresso-machine-clive-coffee|1199.0|1099.0|2026-12-09",
+  "profitec-go-espresso-machine-whole-latte-love|1199.0|1099.0|2026-12-10",
   "rancilio-silvia-pro-x-espresso-machine|2195.0|1995.0|2026-11-30",
+  "rancilio-silvia-pro-x-espresso-machine|2195.0|1995.0|2026-12-10",
   "rocket-espresso-r58-tune-espresso-machine|3890.0|3540.0|2026-11-13"
  ],
  "seeded_at": "2026-10-26T19:20:20.732962Z",
  "targets_sent": [],
- "last_alert_at": "2026-12-09T15:01:03.977377Z"
+ "last_alert_at": "2026-12-10T05:48:07.249754Z"
 }
