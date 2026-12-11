@@ -1,6 +1,16 @@
 {
- "generated_at": "2026-12-10T23:00:31.308257Z",
+ "generated_at": "2026-12-11T12:07:38.764323Z",
  "drops": [
+  {
+   "slug": "gaggia-anima-super-automatic-espresso-machine",
+   "title": "Gaggia Anima Super-Automatic Espresso Machine",
+   "retailer": "Whole Latte Love",
+   "retailer_url": "https://www.wholelattelove.com/products/gaggia-anima-super-automatic-espresso-machine",
+   "old_price": 499.0,
+   "new_price": 469.0,
+   "currency": "USD",
+   "dropped_on": "2026-12-11"
+  },
   {
    "slug": "philips-3200-series-fully-automatic-espresso-machine-lattego-milk-frother-5-coff",
    "title": "Philips 3200 Series Fully Automatic Espresso Machine, LatteGo Milk Frother, 5 Coffee Varieties, Intuitive Touch Display, 100% Ceramic Grinder, AquaClean Filter, My Coffee Choice, Black (EP3241/54)",

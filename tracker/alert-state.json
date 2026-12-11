@@ -44,6 +44,7 @@
   "fellow-espresso-knock-box|39.95|31.95|2026-11-19",
   "fellow-ode-brew-grinder-gen-2|399.95|319.95|2026-11-19",
   "gaggia-anima-super-automatic-espresso-machine|499.0|429.0|2026-11-15",
+  "gaggia-anima-super-automatic-espresso-machine|499.0|469.0|2026-12-11",
   "gaggia-carezza-de-luxe-espresso-machine|229.0|199.0|2026-11-15",
   "gaggia-espresso-evolution|249.0|179.0|2026-11-15",
   "lelit-anna-espresso-machine|599.95|479.95|2026-11-26",
@@ -74,5 +75,5 @@
  ],
  "seeded_at": "2026-10-26T19:20:20.732962Z",
  "targets_sent": [],
- "last_alert_at": "2026-12-10T23:00:31.375487Z"
+ "last_alert_at": "2026-12-11T12:07:38.824401Z"
 }
