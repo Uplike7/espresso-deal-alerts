@@ -1,6 +1,46 @@
 {
- "generated_at": "2026-12-12T05:57:28.285586Z",
+ "generated_at": "2026-12-12T22:24:35.477819Z",
  "drops": [
+  {
+   "slug": "fellow-aiden-precision-coffee-maker",
+   "title": "Fellow Aiden Precision Coffee Maker",
+   "retailer": "Whole Latte Love",
+   "retailer_url": "https://www.wholelattelove.com/products/fellow-aiden-precision-coffee-maker",
+   "old_price": 399.95,
+   "new_price": 319.95,
+   "currency": "USD",
+   "dropped_on": "2026-12-12"
+  },
+  {
+   "slug": "fellow-ode-brew-grinder-gen-2",
+   "title": "Fellow Ode Brew Grinder Gen 2",
+   "retailer": "Whole Latte Love",
+   "retailer_url": "https://www.wholelattelove.com/products/fellow-ode-brew-grinder-gen-2",
+   "old_price": 399.95,
+   "new_price": 319.95,
+   "currency": "USD",
+   "dropped_on": "2026-12-12"
+  },
+  {
+   "slug": "fellow-espresso-knock-box",
+   "title": "Fellow Espresso Knock Box",
+   "retailer": "Whole Latte Love",
+   "retailer_url": "https://www.wholelattelove.com/products/fellow-espresso-knock-box",
+   "old_price": 39.95,
+   "new_price": 31.95,
+   "currency": "USD",
+   "dropped_on": "2026-12-12"
+  },
+  {
+   "slug": "fellow-espresso-58-mm-magnetic-dosing-funnel",
+   "title": "Fellow Espresso 58 mm Magnetic Dosing Funnel",
+   "retailer": "Whole Latte Love",
+   "retailer_url": "https://www.wholelattelove.com/products/fellow-espresso-58-mm-magnetic-dosing-funnel",
+   "old_price": 29.95,
+   "new_price": 23.95,
+   "currency": "USD",
+   "dropped_on": "2026-12-12"
+  },
   {
    "slug": "gaggia-classic-up-espresso-machine",
    "title": "Gaggia Classic Up Espresso Machine",
@@ -80,46 +120,6 @@
    "new_price": 999.95,
    "currency": "USD",
    "dropped_on": "2026-12-09"
-  },
-  {
-   "slug": "profitec-go-espresso-machine-clive-coffee",
-   "title": "Profitec GO Espresso Machine",
-   "retailer": "Clive Coffee",
-   "retailer_url": "https://clivecoffee.com/products/profitec-go-espresso-machine",
-   "old_price": 1199.0,
-   "new_price": 1099.0,
-   "currency": "USD",
-   "dropped_on": "2026-12-09"
-  },
-  {
-   "slug": "df64-gen-2-single-dose-coffee-grinder-official-seller-black-small",
-   "title": "DF64 Gen 2 Single Dose Coffee Grinder (Official Seller) (Black), Small",
-   "retailer": "Amazon",
-   "retailer_url": "https://www.amazon.com/dp/B0D962ZSCM?tag=espressodeala-20",
-   "old_price": 389.0,
-   "new_price": 380.0,
-   "currency": "USD",
-   "dropped_on": "2026-12-09"
-  },
-  {
-   "slug": "arkel-coast-espresso-machine",
-   "title": "Arkel Coast Espresso Machine",
-   "retailer": "Whole Latte Love",
-   "retailer_url": "https://www.wholelattelove.com/products/arkel-coast-espresso-machine",
-   "old_price": 3199.0,
-   "new_price": 2699.0,
-   "currency": "USD",
-   "dropped_on": "2026-12-08"
-  },
-  {
-   "slug": "arkel-tide-espresso-machine",
-   "title": "Arkel Tide Espresso Machine",
-   "retailer": "Whole Latte Love",
-   "retailer_url": "https://www.wholelattelove.com/products/arkel-tide-espresso-machine",
-   "old_price": 4099.0,
-   "new_price": 3499.0,
-   "currency": "USD",
-   "dropped_on": "2026-12-08"
   }
  ]
 }

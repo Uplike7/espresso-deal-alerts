@@ -40,9 +40,13 @@
   "eureka-mignon-specialita-espresso-grinder|549.0|499.0|2026-10-26",
   "eureka-mignon-zero-espresso-grinder|329.0|299.0|2026-10-26",
   "fellow-aiden-precision-coffee-maker|399.95|319.95|2026-11-19",
+  "fellow-aiden-precision-coffee-maker|399.95|319.95|2026-12-12",
   "fellow-espresso-58-mm-magnetic-dosing-funnel|29.95|23.95|2026-11-19",
+  "fellow-espresso-58-mm-magnetic-dosing-funnel|29.95|23.95|2026-12-12",
   "fellow-espresso-knock-box|39.95|31.95|2026-11-19",
+  "fellow-espresso-knock-box|39.95|31.95|2026-12-12",
   "fellow-ode-brew-grinder-gen-2|399.95|319.95|2026-11-19",
+  "fellow-ode-brew-grinder-gen-2|399.95|319.95|2026-12-12",
   "gaggia-anima-super-automatic-espresso-machine|499.0|429.0|2026-11-15",
   "gaggia-anima-super-automatic-espresso-machine|499.0|469.0|2026-12-11",
   "gaggia-carezza-de-luxe-espresso-machine|229.0|199.0|2026-11-15",
@@ -76,5 +80,5 @@
  ],
  "seeded_at": "2026-10-26T19:20:20.732962Z",
  "targets_sent": [],
- "last_alert_at": "2026-12-12T05:57:28.352589Z"
+ "last_alert_at": "2026-12-12T22:24:35.544911Z"
 }
