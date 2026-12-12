@@ -23,6 +23,15 @@ RETAILERS = {'wholelattelove.com': 'Whole Latte Love', 'seattlecoffeegear.com': 
              'idrinkcoffee.com': 'iDrinkCoffee', 'amazon.com': 'Amazon'}
 BASE = "https://espressodealalerts.com/"
 
+def affiliate_url(url, retailer):
+    """Append verified affiliate params to outbound retailer links."""
+    if retailer == 'Amazon':
+        parts = urllib.parse.urlsplit(url)
+        q = dict(urllib.parse.parse_qsl(parts.query))
+        q['tag'] = 'espressodeala-20'
+        return urllib.parse.urlunsplit(parts._replace(query=urllib.parse.urlencode(q)))
+    return url
+
 def slugify(s):
     return re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", s.lower())).strip("-")[:80]
 
@@ -615,7 +624,7 @@ def build_drops(history, products, window_days=7, limit=12):
             except Exception:
                 pass
         drops.append({'slug': p['slug'], 'title': p['title'], 'retailer': p['retailer'],
-                      'retailer_url': url, 'old_price': prev['price'], 'new_price': cur['price'],
+                      'retailer_url': affiliate_url(url, p['retailer']), 'old_price': prev['price'], 'new_price': cur['price'],
                       'currency': p['currency'], 'dropped_on': t[:10], '_t': t})
     drops.sort(key=lambda d: d['_t'], reverse=True)
     for d in drops:
