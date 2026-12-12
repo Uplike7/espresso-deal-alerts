@@ -46,6 +46,7 @@
   "gaggia-anima-super-automatic-espresso-machine|499.0|429.0|2026-11-15",
   "gaggia-anima-super-automatic-espresso-machine|499.0|469.0|2026-12-11",
   "gaggia-carezza-de-luxe-espresso-machine|229.0|199.0|2026-11-15",
+  "gaggia-classic-up-espresso-machine|849.0|749.0|2026-12-12",
   "gaggia-espresso-evolution|249.0|179.0|2026-11-15",
   "lelit-anna-espresso-machine|599.95|479.95|2026-11-26",
   "lelit-bianca-v3-open-box-black|2640.0|2600.0|2026-12-01",
@@ -75,5 +76,5 @@
  ],
  "seeded_at": "2026-10-26T19:20:20.732962Z",
  "targets_sent": [],
- "last_alert_at": "2026-12-11T12:07:38.824401Z"
+ "last_alert_at": "2026-12-12T05:57:28.352589Z"
 }
