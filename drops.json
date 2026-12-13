@@ -1,6 +1,46 @@
 {
- "generated_at": "2026-12-12T22:24:35.477819Z",
+ "generated_at": "2026-12-13T10:03:08.493525Z",
  "drops": [
+  {
+   "slug": "delonghi-dedica-duo-ec890-espresso-machine",
+   "title": "DeLonghi Dedica Duo EC890 Espresso Machine",
+   "retailer": "Seattle Coffee Gear",
+   "retailer_url": "https://www.seattlecoffeegear.com/products/delonghi-dedica-duo-espresso-machine",
+   "old_price": 249.95,
+   "new_price": 199.95,
+   "currency": "USD",
+   "dropped_on": "2026-12-13"
+  },
+  {
+   "slug": "delonghi-magnifica-evo-ecam29043sb",
+   "title": "DeLonghi Magnifica Evo ECAM29043SB",
+   "retailer": "Whole Latte Love",
+   "retailer_url": "https://www.wholelattelove.com/products/delonghi-magnifica-evo-ecam29043sb",
+   "old_price": 749.95,
+   "new_price": 549.95,
+   "currency": "USD",
+   "dropped_on": "2026-12-13"
+  },
+  {
+   "slug": "de-longhi-magnifica-start-automatic-espresso-machine-milk-frother-black",
+   "title": "De'Longhi Magnifica Start Automatic Espresso Machine, Milk Frother, Black",
+   "retailer": "Amazon",
+   "retailer_url": "https://www.amazon.com/dp/B0D96XT9BF?tag=espressodeala-20",
+   "old_price": 599.95,
+   "new_price": 499.95,
+   "currency": "USD",
+   "dropped_on": "2026-12-13"
+  },
+  {
+   "slug": "delonghi-eletta-explore-espresso-machine",
+   "title": "Delonghi Eletta Explore Espresso Machine",
+   "retailer": "Whole Latte Love",
+   "retailer_url": "https://www.wholelattelove.com/products/delonghi-eletta-explore-espresso-machine",
+   "old_price": 1999.95,
+   "new_price": 1799.95,
+   "currency": "USD",
+   "dropped_on": "2026-12-13"
+  },
   {
    "slug": "fellow-aiden-precision-coffee-maker",
    "title": "Fellow Aiden Precision Coffee Maker",
@@ -80,46 +120,6 @@
    "new_price": 1099.0,
    "currency": "USD",
    "dropped_on": "2026-12-10"
-  },
-  {
-   "slug": "rancilio-silvia-pro-x-espresso-machine",
-   "title": "Rancilio Silvia Pro X Espresso Machine",
-   "retailer": "Seattle Coffee Gear",
-   "retailer_url": "https://www.seattlecoffeegear.com/products/rancilio-silvia-pro-x-espresso-machine",
-   "old_price": 2195.0,
-   "new_price": 1995.0,
-   "currency": "USD",
-   "dropped_on": "2026-12-10"
-  },
-  {
-   "slug": "ninja-luxe-caf-premier-3-in-1-espresso-machine-stainless-steel-es601",
-   "title": "Ninja\u00ae Luxe Caf\u00e9 Premier 3-in-1 Espresso Machine, Stainless Steel, ES601",
-   "retailer": "Amazon",
-   "retailer_url": "https://www.amazon.com/dp/B0D45PK5V4?tag=espressodeala-20",
-   "old_price": 499.95,
-   "new_price": 499.0,
-   "currency": "USD",
-   "dropped_on": "2026-12-10"
-  },
-  {
-   "slug": "de-longhi-magnifica-start-automatic-espresso-machine-milk-frother-black",
-   "title": "De'Longhi Magnifica Start Automatic Espresso Machine, Milk Frother, Black",
-   "retailer": "Amazon",
-   "retailer_url": "https://www.amazon.com/dp/B0D96XT9BF?tag=espressodeala-20",
-   "old_price": 599.95,
-   "new_price": 584.36,
-   "currency": "USD",
-   "dropped_on": "2026-12-09"
-  },
-  {
-   "slug": "breville-barista-touch-impress-espresso-machine",
-   "title": "Breville Barista Touch Impress Espresso Machine",
-   "retailer": "Seattle Coffee Gear",
-   "retailer_url": "https://www.seattlecoffeegear.com/products/breville-barista-touch-impress-espresso-machines",
-   "old_price": 1199.95,
-   "new_price": 999.95,
-   "currency": "USD",
-   "dropped_on": "2026-12-09"
   }
  ]
 }
