@@ -94,6 +94,17 @@ SOLD_NOTE = ('<p class="sold-note">Sold out — we keep tracking it and will '
 AMAZON_TAG = "espressodeala-20"
 EBAY_CAMPID = "5339219076"
 
+
+def affiliate_url(url):
+    """Apply the verified Amazon tag to generated Amazon retailer links."""
+    parts = urllib.parse.urlsplit(url)
+    host = (parts.hostname or "").lower()
+    if host == "amazon.com" or host.endswith(".amazon.com") or ".amazon." in host:
+        q = dict(urllib.parse.parse_qsl(parts.query))
+        q["tag"] = AMAZON_TAG
+        return urllib.parse.urlunsplit(parts._replace(query=urllib.parse.urlencode(q)))
+    return url
+
 # Editorial bar for the generated "biggest price drops" section (see the
 # module docstring): a recorded drop step must be at least this large in
 # absolute and percentage terms (percentage rounded, as the badge shows
@@ -470,7 +481,7 @@ class Sync:
             f'<span class="cur">{p["currency"]}</span> '
             f'<span class="ret">{html.escape(p["retailer"])}</span></div>\n'
             f'        <div class="acts">'
-            f'<a class="cta" href="{html.escape(p["retailer_url"], quote=True)}" '
+            f'<a class="cta" href="{html.escape(affiliate_url(p["retailer_url"]), quote=True)}" '
             f'rel="nofollow sponsored" target="_blank">Check Today’s Price &rarr;</a>'
             f'<a class="cta2" href="{amazon}" rel="nofollow sponsored" '
             f'target="_blank">Also on Amazon &rarr;</a>'
