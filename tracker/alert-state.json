@@ -38,6 +38,7 @@
   "df64-gen-2-single-dose-coffee-grinder-official-seller-black-small|389.0|380.0|2026-12-09",
   "eureka-mignon-crono-brew-coffee-grinder|229.0|199.0|2026-10-26",
   "eureka-mignon-filtro-burr-grinder-matte-black|259.0|207.2|2026-11-24",
+  "eureka-mignon-filtro-burr-grinder-matte-black|259.0|220.15|2026-12-14",
   "eureka-mignon-notte-espresso-grinder|299.0|279.0|2026-10-26",
   "eureka-mignon-notte-espresso-grinder|299.0|279.0|2026-11-25",
   "eureka-mignon-silenzio-55-espresso-grinder|399.0|349.0|2026-11-25",
@@ -84,5 +85,5 @@
  ],
  "seeded_at": "2026-10-26T19:20:20.732962Z",
  "targets_sent": [],
- "last_alert_at": "2026-12-13T10:03:08.550040Z"
+ "last_alert_at": "2026-12-14T17:37:50.564002Z"
 }

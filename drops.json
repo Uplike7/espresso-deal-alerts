@@ -1,6 +1,16 @@
 {
- "generated_at": "2026-12-14T02:00:43.315369Z",
+ "generated_at": "2026-12-14T17:37:50.474201Z",
  "drops": [
+  {
+   "slug": "eureka-mignon-filtro-burr-grinder-matte-black",
+   "title": "Eureka Mignon Filtro Burr Grinder - Matte Black",
+   "retailer": "iDrinkCoffee",
+   "retailer_url": "https://www.idrinkcoffee.com/products/eureka-mignon-filtro-burr-grinder-matte-black",
+   "old_price": 259.0,
+   "new_price": 220.15,
+   "currency": "CAD",
+   "dropped_on": "2026-12-14"
+  },
   {
    "slug": "delonghi-dedica-duo-ec890-espresso-machine",
    "title": "DeLonghi Dedica Duo EC890 Espresso Machine",
@@ -108,16 +118,6 @@
    "retailer_url": "https://www.amazon.com/dp/B07VFY4MXM?tag=espressodeala-20",
    "old_price": 649.99,
    "new_price": 640.0,
-   "currency": "USD",
-   "dropped_on": "2026-12-10"
-  },
-  {
-   "slug": "profitec-go-espresso-machine-whole-latte-love",
-   "title": "Profitec GO Espresso Machine",
-   "retailer": "Whole Latte Love",
-   "retailer_url": "https://www.wholelattelove.com/products/profitec-go-espresso-machine",
-   "old_price": 1199.0,
-   "new_price": 1099.0,
    "currency": "USD",
    "dropped_on": "2026-12-10"
   }
