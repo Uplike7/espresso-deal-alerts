@@ -1,6 +1,16 @@
 {
- "generated_at": "2026-12-18T02:29:04.742485Z",
+ "generated_at": "2026-12-18T09:48:09.298769Z",
  "drops": [
+  {
+   "slug": "breville-the-dual-boiler-bes920-espresso-machine",
+   "title": "Breville The Dual Boiler BES920 Espresso Machine",
+   "retailer": "iDrinkCoffee",
+   "retailer_url": "https://www.idrinkcoffee.com/products/breville-the-dual-boiler-bes920-espresso-machine",
+   "old_price": 2399.99,
+   "new_price": 1849.99,
+   "currency": "CAD",
+   "dropped_on": "2026-12-18"
+  },
   {
    "slug": "breville-bes870xl-barista-express",
    "title": "Breville BES870XL Barista Express",
@@ -108,16 +118,6 @@
    "retailer_url": "https://www.wholelattelove.com/products/fellow-espresso-knock-box",
    "old_price": 39.95,
    "new_price": 31.95,
-   "currency": "USD",
-   "dropped_on": "2026-12-12"
-  },
-  {
-   "slug": "fellow-espresso-58-mm-magnetic-dosing-funnel",
-   "title": "Fellow Espresso 58 mm Magnetic Dosing Funnel",
-   "retailer": "Whole Latte Love",
-   "retailer_url": "https://www.wholelattelove.com/products/fellow-espresso-58-mm-magnetic-dosing-funnel",
-   "old_price": 29.95,
-   "new_price": 23.95,
    "currency": "USD",
    "dropped_on": "2026-12-12"
   }
