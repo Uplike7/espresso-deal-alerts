@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-19T22:16:52.723728Z",
+ "generated_at": "2026-12-20T01:09:51.260674Z",
  "drops": [
   {
    "slug": "philips-3200-series-fully-automatic-espresso-machine-lattego-milk-frother-5-coff",
    "title": "Philips 3200 Series Fully Automatic Espresso Machine, LatteGo Milk Frother, 5 Coffee Varieties, Intuitive Touch Display, 100% Ceramic Grinder, AquaClean Filter, My Coffee Choice, Black (EP3241/54)",
    "retailer": "Amazon",
    "retailer_url": "https://www.amazon.com/dp/B07VFY4MXM?tag=espressodeala-20",
-   "old_price": 629.8,
-   "new_price": 628.25,
+   "old_price": 630.0,
+   "new_price": 626.35,
    "currency": "USD",
-   "dropped_on": "2026-12-18"
+   "dropped_on": "2026-12-20"
   },
   {
    "slug": "breville-the-dual-boiler-bes920-espresso-machine",
@@ -90,36 +90,6 @@
    "new_price": 1799.95,
    "currency": "USD",
    "dropped_on": "2026-12-13"
-  },
-  {
-   "slug": "fellow-aiden-precision-coffee-maker",
-   "title": "Fellow Aiden Precision Coffee Maker",
-   "retailer": "Whole Latte Love",
-   "retailer_url": "https://www.wholelattelove.com/products/fellow-aiden-precision-coffee-maker",
-   "old_price": 399.95,
-   "new_price": 319.95,
-   "currency": "USD",
-   "dropped_on": "2026-12-12"
-  },
-  {
-   "slug": "fellow-ode-brew-grinder-gen-2",
-   "title": "Fellow Ode Brew Grinder Gen 2",
-   "retailer": "Whole Latte Love",
-   "retailer_url": "https://www.wholelattelove.com/products/fellow-ode-brew-grinder-gen-2",
-   "old_price": 399.95,
-   "new_price": 319.95,
-   "currency": "USD",
-   "dropped_on": "2026-12-12"
-  },
-  {
-   "slug": "fellow-espresso-knock-box",
-   "title": "Fellow Espresso Knock Box",
-   "retailer": "Whole Latte Love",
-   "retailer_url": "https://www.wholelattelove.com/products/fellow-espresso-knock-box",
-   "old_price": 39.95,
-   "new_price": 31.95,
-   "currency": "USD",
-   "dropped_on": "2026-12-12"
   }
  ]
 }
