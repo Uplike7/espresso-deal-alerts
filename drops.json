@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T06:32:55.236152Z",
+ "generated_at": "2026-12-20T13:30:26.614363Z",
  "drops": [
   {
    "slug": "philips-3200-series-fully-automatic-espresso-machine-lattego-milk-frother-5-coff",
@@ -7,7 +7,7 @@
    "retailer": "Amazon",
    "retailer_url": "https://www.amazon.com/dp/B07VFY4MXM?tag=espressodeala-20",
    "old_price": 630.0,
-   "new_price": 626.35,
+   "new_price": 628.19,
    "currency": "USD",
    "dropped_on": "2026-12-20"
   },
@@ -50,46 +50,6 @@
    "new_price": 220.15,
    "currency": "CAD",
    "dropped_on": "2026-12-14"
-  },
-  {
-   "slug": "delonghi-dedica-duo-ec890-espresso-machine",
-   "title": "DeLonghi Dedica Duo EC890 Espresso Machine",
-   "retailer": "Seattle Coffee Gear",
-   "retailer_url": "https://www.seattlecoffeegear.com/products/delonghi-dedica-duo-espresso-machine",
-   "old_price": 249.95,
-   "new_price": 199.95,
-   "currency": "USD",
-   "dropped_on": "2026-12-13"
-  },
-  {
-   "slug": "delonghi-magnifica-evo-ecam29043sb",
-   "title": "DeLonghi Magnifica Evo ECAM29043SB",
-   "retailer": "Whole Latte Love",
-   "retailer_url": "https://www.wholelattelove.com/products/delonghi-magnifica-evo-ecam29043sb",
-   "old_price": 749.95,
-   "new_price": 549.95,
-   "currency": "USD",
-   "dropped_on": "2026-12-13"
-  },
-  {
-   "slug": "de-longhi-magnifica-start-automatic-espresso-machine-milk-frother-black",
-   "title": "De'Longhi Magnifica Start Automatic Espresso Machine, Milk Frother, Black",
-   "retailer": "Amazon",
-   "retailer_url": "https://www.amazon.com/dp/B0D96XT9BF?tag=espressodeala-20",
-   "old_price": 599.95,
-   "new_price": 499.95,
-   "currency": "USD",
-   "dropped_on": "2026-12-13"
-  },
-  {
-   "slug": "delonghi-eletta-explore-espresso-machine",
-   "title": "Delonghi Eletta Explore Espresso Machine",
-   "retailer": "Whole Latte Love",
-   "retailer_url": "https://www.wholelattelove.com/products/delonghi-eletta-explore-espresso-machine",
-   "old_price": 1999.95,
-   "new_price": 1799.95,
-   "currency": "USD",
-   "dropped_on": "2026-12-13"
   }
  ]
 }
