@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T09:14:26.645503Z",
+ "generated_at": "2026-12-21T19:11:48.480514Z",
  "drops": [
   {
    "slug": "philips-3200-series-fully-automatic-espresso-machine-lattego-milk-frother-5-coff",
@@ -40,16 +40,6 @@
    "new_price": 499.95,
    "currency": "USD",
    "dropped_on": "2026-12-16"
-  },
-  {
-   "slug": "eureka-mignon-filtro-burr-grinder-matte-black",
-   "title": "Eureka Mignon Filtro Burr Grinder - Matte Black",
-   "retailer": "iDrinkCoffee",
-   "retailer_url": "https://www.idrinkcoffee.com/products/eureka-mignon-filtro-burr-grinder-matte-black",
-   "old_price": 259.0,
-   "new_price": 220.15,
-   "currency": "CAD",
-   "dropped_on": "2026-12-14"
   }
  ]
 }
