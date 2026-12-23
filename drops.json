@@ -1,6 +1,76 @@
 {
- "generated_at": "2026-12-23T17:57:53.261056Z",
+ "generated_at": "2026-12-23T23:11:16.809976Z",
  "drops": [
+  {
+   "slug": "caye-smart-x-super-automatic-espresso-machine-white",
+   "title": "Caye Smart X Super Automatic Espresso Machine - White",
+   "retailer": "iDrinkCoffee",
+   "retailer_url": "https://www.idrinkcoffee.com/products/caye-smart-x-super-automatic-espresso-machine-white",
+   "old_price": 25995.0,
+   "new_price": 22095.75,
+   "currency": "CAD",
+   "dropped_on": "2026-12-23"
+  },
+  {
+   "slug": "eureka-mignon-filtro-burr-grinder-matte-black",
+   "title": "Eureka Mignon Filtro Burr Grinder - Matte Black",
+   "retailer": "iDrinkCoffee",
+   "retailer_url": "https://www.idrinkcoffee.com/products/eureka-mignon-filtro-burr-grinder-matte-black",
+   "old_price": 220.15,
+   "new_price": 207.2,
+   "currency": "CAD",
+   "dropped_on": "2026-12-23"
+  },
+  {
+   "slug": "mazzer-kony-g-grind-by-weight-grinder-white",
+   "title": "Mazzer Kony G (Grind By Weight) Grinder - White",
+   "retailer": "iDrinkCoffee",
+   "retailer_url": "https://www.idrinkcoffee.com/products/mazzer-kony-g-grind-by-weight-grinder-white",
+   "old_price": 5495.0,
+   "new_price": 4670.75,
+   "currency": "CAD",
+   "dropped_on": "2026-12-23"
+  },
+  {
+   "slug": "mazzer-super-jolly-g-grind-by-weight-grinder-matte-black",
+   "title": "Mazzer Super Jolly G (Grind By Weight) Grinder - Matte Black",
+   "retailer": "iDrinkCoffee",
+   "retailer_url": "https://www.idrinkcoffee.com/products/mazzer-super-jolly-g-grind-by-weight-grinder-matte-black",
+   "old_price": 3945.0,
+   "new_price": 3353.25,
+   "currency": "CAD",
+   "dropped_on": "2026-12-23"
+  },
+  {
+   "slug": "sanremo-x-one-grinder-white",
+   "title": "Sanremo X-ONE Grinder - White",
+   "retailer": "iDrinkCoffee",
+   "retailer_url": "https://www.idrinkcoffee.com/products/sanremo-x-one-grinder-white",
+   "old_price": 9990.0,
+   "new_price": 8491.5,
+   "currency": "CAD",
+   "dropped_on": "2026-12-23"
+  },
+  {
+   "slug": "bunn-36000-1189-cleaning-tablets-cafiza-100t",
+   "title": "Bunn 36000.1189 Cleaning Tablets, Cafiza 100T",
+   "retailer": "iDrinkCoffee",
+   "retailer_url": "https://www.idrinkcoffee.com/products/bunn-36000-1189-cleaning-tablets-cafiza-100t",
+   "old_price": 35.38,
+   "new_price": 30.07,
+   "currency": "CAD",
+   "dropped_on": "2026-12-23"
+  },
+  {
+   "slug": "coffee-brain-espresso-tamper-58mm-black",
+   "title": "Coffee Brain Espresso Tamper - 58mm - Black",
+   "retailer": "iDrinkCoffee",
+   "retailer_url": "https://www.idrinkcoffee.com/products/coffee-brain-espresso-tamper-58mm-black",
+   "old_price": 29.95,
+   "new_price": 25.46,
+   "currency": "CAD",
+   "dropped_on": "2026-12-23"
+  },
   {
    "slug": "philips-3200-series-fully-automatic-espresso-machine-lattego-milk-frother-5-coff",
    "title": "Philips 3200 Series Fully Automatic Espresso Machine, LatteGo Milk Frother, 5 Coffee Varieties, Intuitive Touch Display, 100% Ceramic Grinder, AquaClean Filter, My Coffee Choice, Black (EP3241/54)",
@@ -50,16 +120,6 @@
    "new_price": 499.95,
    "currency": "USD",
    "dropped_on": "2026-12-17"
-  },
-  {
-   "slug": "breville-barista-express-espresso-machine",
-   "title": "Breville Barista Express Espresso Machine",
-   "retailer": "Seattle Coffee Gear",
-   "retailer_url": "https://www.seattlecoffeegear.com/products/breville-barista-express-espresso-machine",
-   "old_price": 549.95,
-   "new_price": 499.95,
-   "currency": "USD",
-   "dropped_on": "2026-12-16"
   }
  ]
 }

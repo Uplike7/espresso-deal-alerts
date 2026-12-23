@@ -25,8 +25,11 @@
   "breville-the-dual-boiler-bes920-espresso-machine|2399.99|1849.99|2026-12-18",
   "breville-the-oracle-jet|1999.95|1799.95|2026-11-24",
   "bunn-36000-1189-cleaning-tablets-cafiza-100t|35.38|30.07|2026-11-24",
+  "bunn-36000-1189-cleaning-tablets-cafiza-100t|35.38|30.07|2026-12-23",
   "caye-smart-x-super-automatic-espresso-machine-white|25995.0|22095.75|2026-11-24",
+  "caye-smart-x-super-automatic-espresso-machine-white|25995.0|22095.75|2026-12-23",
   "coffee-brain-espresso-tamper-58mm-black|29.95|25.46|2026-11-24",
+  "coffee-brain-espresso-tamper-58mm-black|29.95|25.46|2026-12-23",
   "compak-i3-pro-black-open-box-sn-859192|1050.0|995.0|2026-11-13",
   "de-longhi-magnifica-start-automatic-espresso-machine-milk-frother-black|449.95|382.49|2026-11-30",
   "de-longhi-magnifica-start-automatic-espresso-machine-milk-frother-black|599.95|449.95|2026-11-12",
@@ -41,6 +44,7 @@
   "df64-gen-2-single-dose-coffee-grinder-official-seller-black-small|389.0|380.0|2026-12-09",
   "ecm-mechanika-max-ii|2499.0|2399.0|2026-12-22",
   "eureka-mignon-crono-brew-coffee-grinder|229.0|199.0|2026-10-26",
+  "eureka-mignon-filtro-burr-grinder-matte-black|220.15|207.2|2026-12-23",
   "eureka-mignon-filtro-burr-grinder-matte-black|259.0|207.2|2026-11-24",
   "eureka-mignon-filtro-burr-grinder-matte-black|259.0|220.15|2026-12-14",
   "eureka-mignon-notte-espresso-grinder|299.0|279.0|2026-10-26",
@@ -66,7 +70,9 @@
   "lelit-elizabeth-dual-boiler-espresso-machine|1799.95|1439.95|2026-11-26",
   "lelit-mara-x-espresso-machine|1699.95|1359.95|2026-11-26",
   "mazzer-kony-g-grind-by-weight-grinder-white|5495.0|4670.75|2026-11-24",
+  "mazzer-kony-g-grind-by-weight-grinder-white|5495.0|4670.75|2026-12-23",
   "mazzer-super-jolly-g-grind-by-weight-grinder-matte-black|3945.0|3353.25|2026-11-24",
+  "mazzer-super-jolly-g-grind-by-weight-grinder-matte-black|3945.0|3353.25|2026-12-23",
   "ninja-luxe-caf-premier-3-in-1-espresso-machine-stainless-steel-es601|499.95|499.0|2026-11-24",
   "ninja-luxe-caf-premier-3-in-1-espresso-machine-stainless-steel-es601|499.95|499.0|2026-12-10",
   "ninja-luxe-caf-premier-3-in-1-espresso-machine-stainless-steel-es601|499.99|499.95|2026-12-07",
@@ -96,9 +102,10 @@
   "profitec-go-espresso-machine-whole-latte-love|1199.0|1099.0|2026-12-10",
   "rancilio-silvia-pro-x-espresso-machine|2195.0|1995.0|2026-11-30",
   "rancilio-silvia-pro-x-espresso-machine|2195.0|1995.0|2026-12-10",
-  "rocket-espresso-r58-tune-espresso-machine|3890.0|3540.0|2026-11-13"
+  "rocket-espresso-r58-tune-espresso-machine|3890.0|3540.0|2026-11-13",
+  "sanremo-x-one-grinder-white|9990.0|8491.5|2026-12-23"
  ],
  "seeded_at": "2026-10-26T19:20:20.732962Z",
  "targets_sent": [],
- "last_alert_at": "2026-12-23T10:20:15.615839Z"
+ "last_alert_at": "2026-12-23T23:11:16.888632Z"
 }
