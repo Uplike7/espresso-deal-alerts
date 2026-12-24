@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T18:53:53.888306Z",
+ "generated_at": "2026-12-24T23:34:16.846576Z",
  "drops": [
   {
    "slug": "caye-smart-x-super-automatic-espresso-machine-white",
@@ -110,16 +110,6 @@
    "new_price": 1849.99,
    "currency": "CAD",
    "dropped_on": "2026-12-18"
-  },
-  {
-   "slug": "breville-bes870xl-barista-express",
-   "title": "Breville BES870XL Barista Express",
-   "retailer": "Whole Latte Love",
-   "retailer_url": "https://www.wholelattelove.com/products/breville-bes870xl-barista-express",
-   "old_price": 549.95,
-   "new_price": 499.95,
-   "currency": "USD",
-   "dropped_on": "2026-12-17"
   }
  ]
 }
