@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T06:20:57.628053Z",
+ "generated_at": "2026-12-25T14:52:43.020622Z",
  "drops": [
   {
    "slug": "caye-smart-x-super-automatic-espresso-machine-white",
@@ -100,16 +100,6 @@
    "new_price": 499.95,
    "currency": "USD",
    "dropped_on": "2026-12-22"
-  },
-  {
-   "slug": "breville-the-dual-boiler-bes920-espresso-machine",
-   "title": "Breville The Dual Boiler BES920 Espresso Machine",
-   "retailer": "iDrinkCoffee",
-   "retailer_url": "https://www.idrinkcoffee.com/products/breville-the-dual-boiler-bes920-espresso-machine",
-   "old_price": 2399.99,
-   "new_price": 1849.99,
-   "currency": "CAD",
-   "dropped_on": "2026-12-18"
   }
  ]
 }
