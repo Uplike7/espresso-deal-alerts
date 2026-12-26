@@ -1,6 +1,16 @@
 {
- "generated_at": "2026-12-25T20:37:58.904553Z",
+ "generated_at": "2026-12-26T01:18:03.451700Z",
  "drops": [
+  {
+   "slug": "rocket-espresso-r58-tune-espresso-machine",
+   "title": "Rocket Espresso R58 TUNE Espresso Machine",
+   "retailer": "Whole Latte Love",
+   "retailer_url": "https://www.wholelattelove.com/products/rocket-espresso-r58-tune-espresso-machine",
+   "old_price": 3890.0,
+   "new_price": 3790.0,
+   "currency": "USD",
+   "dropped_on": "2026-12-26"
+  },
   {
    "slug": "caye-smart-x-super-automatic-espresso-machine-white",
    "title": "Caye Smart X Super Automatic Espresso Machine - White",
