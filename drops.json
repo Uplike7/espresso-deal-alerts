@@ -1,6 +1,16 @@
 {
- "generated_at": "2026-12-26T14:58:09.110980Z",
+ "generated_at": "2026-12-26T19:28:29.007907Z",
  "drops": [
+  {
+   "slug": "philips-3200-series-fully-automatic-espresso-machine-lattego-milk-frother-5-coff",
+   "title": "Philips 3200 Series Fully Automatic Espresso Machine, LatteGo Milk Frother, 5 Coffee Varieties, Intuitive Touch Display, 100% Ceramic Grinder, AquaClean Filter, My Coffee Choice, Black (EP3241/54)",
+   "retailer": "Amazon",
+   "retailer_url": "https://www.amazon.com/dp/B07VFY4MXM?tag=espressodeala-20",
+   "old_price": 630.0,
+   "new_price": 529.0,
+   "currency": "USD",
+   "dropped_on": "2026-12-26"
+  },
   {
    "slug": "rocket-espresso-r58-tune-espresso-machine",
    "title": "Rocket Espresso R58 TUNE Espresso Machine",
@@ -79,16 +89,6 @@
    "old_price": 29.95,
    "new_price": 25.46,
    "currency": "CAD",
-   "dropped_on": "2026-12-23"
-  },
-  {
-   "slug": "philips-3200-series-fully-automatic-espresso-machine-lattego-milk-frother-5-coff",
-   "title": "Philips 3200 Series Fully Automatic Espresso Machine, LatteGo Milk Frother, 5 Coffee Varieties, Intuitive Touch Display, 100% Ceramic Grinder, AquaClean Filter, My Coffee Choice, Black (EP3241/54)",
-   "retailer": "Amazon",
-   "retailer_url": "https://www.amazon.com/dp/B07VFY4MXM?tag=espressodeala-20",
-   "old_price": 625.56,
-   "new_price": 625.51,
-   "currency": "USD",
    "dropped_on": "2026-12-23"
   },
   {

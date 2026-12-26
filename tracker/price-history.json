@@ -1333,6 +1333,12 @@
     "price": 995.0,
     "compare_at": 1251.22,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 995.0,
+    "compare_at": 1251.22,
+    "available": true
    }
   ],
   "current": 995.0
@@ -3403,6 +3409,12 @@
     "price": 3495.0,
     "compare_at": null,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 3495.0,
+    "compare_at": null,
+    "available": true
    }
   ],
   "current": 3495.0
@@ -4432,6 +4444,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 2170.0,
+    "compare_at": 2495.0,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 2170.0,
     "compare_at": 2495.0,
     "available": true
@@ -5716,6 +5734,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 2640.0,
+    "compare_at": 2999.95,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 2640.0,
     "compare_at": 2999.95,
     "available": true
@@ -7057,6 +7081,12 @@
     "price": 3895.0,
     "compare_at": null,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 3895.0,
+    "compare_at": null,
+    "available": true
    }
   ],
   "current": 3895.0
@@ -8392,6 +8422,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 2795.0,
+    "compare_at": null,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 2795.0,
     "compare_at": null,
     "available": true
@@ -9733,6 +9769,12 @@
     "price": 3199.0,
     "compare_at": null,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 3199.0,
+    "compare_at": null,
+    "available": true
    }
   ],
   "current": 3199.0
@@ -11068,6 +11110,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 2895.0,
+    "compare_at": 3500.0,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 2895.0,
     "compare_at": 3500.0,
     "available": true
@@ -12409,6 +12457,12 @@
     "price": 6990.0,
     "compare_at": 5990.0,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 6990.0,
+    "compare_at": 5990.0,
+    "available": true
    }
   ],
   "current": 6990.0
@@ -13744,6 +13798,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 200.0,
+    "compare_at": null,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 200.0,
     "compare_at": null,
     "available": true
@@ -15085,6 +15145,12 @@
     "price": 529.95,
     "compare_at": 529.95,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 529.95,
+    "compare_at": 529.95,
+    "available": true
    }
   ],
   "current": 529.95
@@ -16420,6 +16486,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 3495.0,
+    "compare_at": null,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 3495.0,
     "compare_at": null,
     "available": true
@@ -17761,6 +17833,12 @@
     "price": 22095.75,
     "compare_at": 25995.0,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 22095.75,
+    "compare_at": 25995.0,
+    "available": true
    }
   ],
   "current": 22095.75
@@ -19096,6 +19174,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 207.2,
+    "compare_at": 259.0,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 207.2,
     "compare_at": 259.0,
     "available": true
@@ -20437,6 +20521,12 @@
     "price": 2995.0,
     "compare_at": null,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 2995.0,
+    "compare_at": null,
+    "available": true
    }
   ],
   "current": 2995.0
@@ -21775,6 +21865,12 @@
     "price": 4995.0,
     "compare_at": null,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 4995.0,
+    "compare_at": null,
+    "available": true
    }
   ],
   "current": 4995.0
@@ -23110,6 +23206,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 5295.0,
+    "compare_at": null,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 5295.0,
     "compare_at": null,
     "available": true
@@ -25393,6 +25495,12 @@
     "price": 4670.75,
     "compare_at": 5495.0,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 4670.75,
+    "compare_at": 5495.0,
+    "available": true
    }
   ],
   "current": 4670.75
@@ -26728,6 +26836,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 3353.25,
+    "compare_at": 3945.0,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 3353.25,
     "compare_at": 3945.0,
     "available": true
@@ -28069,6 +28183,12 @@
     "price": 8491.5,
     "compare_at": 9990.0,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 8491.5,
+    "compare_at": 9990.0,
+    "available": true
    }
   ],
   "current": 8491.5
@@ -29404,6 +29524,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 2415.0,
+    "compare_at": null,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 2415.0,
     "compare_at": null,
     "available": true
@@ -30745,6 +30871,12 @@
     "price": 2095.0,
     "compare_at": null,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 2095.0,
+    "compare_at": null,
+    "available": true
    }
   ],
   "current": 2095.0
@@ -32080,6 +32212,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 599.95,
+    "compare_at": null,
+    "available": false
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 599.95,
     "compare_at": null,
     "available": false
@@ -33421,6 +33559,12 @@
     "price": 2529.08,
     "compare_at": 2749.0,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 2529.08,
+    "compare_at": 2749.0,
+    "available": true
    }
   ],
   "current": 2529.08
@@ -34756,6 +34900,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 2985.4,
+    "compare_at": 3245.0,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 2985.4,
     "compare_at": 3245.0,
     "available": true
@@ -36097,6 +36247,12 @@
     "price": 6568.8,
     "compare_at": 7140.0,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 6568.8,
+    "compare_at": 7140.0,
+    "available": true
    }
   ],
   "current": 6568.8
@@ -37432,6 +37588,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 2860.97,
+    "compare_at": 3250.0,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 2860.97,
     "compare_at": 3250.0,
     "available": true
@@ -38773,6 +38935,12 @@
     "price": 4232.0,
     "compare_at": 4600.0,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 4232.0,
+    "compare_at": 4600.0,
+    "available": true
    }
   ],
   "current": 4232.0
@@ -40108,6 +40276,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 3523.6,
+    "compare_at": 3830.0,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 3523.6,
     "compare_at": 3830.0,
     "available": true
@@ -41449,6 +41623,12 @@
     "price": 4232.0,
     "compare_at": 4600.0,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 4232.0,
+    "compare_at": 4600.0,
+    "available": true
    }
   ],
   "current": 4232.0
@@ -42784,6 +42964,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 3523.6,
+    "compare_at": 3830.0,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 3523.6,
     "compare_at": 3830.0,
     "available": true
@@ -44125,6 +44311,12 @@
     "price": 2420.97,
     "compare_at": 2750.0,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 2420.97,
+    "compare_at": 2750.0,
+    "available": true
    }
   ],
   "current": 2420.97
@@ -45460,6 +45652,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 13000.0,
+    "compare_at": null,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 13000.0,
     "compare_at": null,
     "available": true
@@ -46801,6 +46999,12 @@
     "price": 2699.0,
     "compare_at": 2699.0,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 2699.0,
+    "compare_at": 2699.0,
+    "available": true
    }
   ],
   "current": 2699.0
@@ -48136,6 +48340,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 3499.0,
+    "compare_at": 3499.0,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 3499.0,
     "compare_at": 3499.0,
     "available": true
@@ -49477,6 +49687,12 @@
     "price": 4849.0,
     "compare_at": 4849.0,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 4849.0,
+    "compare_at": 4849.0,
+    "available": true
    }
   ],
   "current": 4849.0
@@ -50812,6 +51028,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 1299.0,
+    "compare_at": 1299.0,
+    "available": false
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 1299.0,
     "compare_at": 1299.0,
     "available": false
@@ -52153,6 +52375,12 @@
     "price": 2399.0,
     "compare_at": 2849.0,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 2399.0,
+    "compare_at": 2849.0,
+    "available": true
    }
   ],
   "current": 2399.0
@@ -53488,6 +53716,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 2399.0,
+    "compare_at": 2399.0,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 2399.0,
     "compare_at": 2399.0,
     "available": true
@@ -54829,6 +55063,12 @@
     "price": 3799.0,
     "compare_at": 3799.0,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 3799.0,
+    "compare_at": 3799.0,
+    "available": true
    }
   ],
   "current": 3799.0
@@ -56164,6 +56404,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 2799.0,
+    "compare_at": 2999.0,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 2799.0,
     "compare_at": 2999.0,
     "available": true
@@ -57505,6 +57751,12 @@
     "price": 2999.0,
     "compare_at": 3599.0,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 2999.0,
+    "compare_at": 3599.0,
+    "available": true
    }
   ],
   "current": 2999.0
@@ -58840,6 +59092,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 629.95,
+    "compare_at": 799.95,
+    "available": false
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 629.95,
     "compare_at": 799.95,
     "available": false
@@ -60181,6 +60439,12 @@
     "price": 2600.0,
     "compare_at": 2900.0,
     "available": false
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 2600.0,
+    "compare_at": 2900.0,
+    "available": false
    }
   ],
   "current": 2600.0
@@ -61519,6 +61783,12 @@
     "price": 3790.0,
     "compare_at": 3890.0,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 3790.0,
+    "compare_at": 3890.0,
+    "available": true
    }
   ],
   "current": 3790.0
@@ -62842,6 +63112,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 250.0,
+    "compare_at": null,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 250.0,
     "compare_at": null,
     "available": true
@@ -64171,6 +64447,12 @@
     "price": 549.0,
     "compare_at": null,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 549.0,
+    "compare_at": null,
+    "available": true
    }
   ],
   "current": 549.0
@@ -65494,6 +65776,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 1099.0,
+    "compare_at": 1199.0,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 1099.0,
     "compare_at": 1199.0,
     "available": true
@@ -66823,6 +67111,12 @@
     "price": 699.95,
     "compare_at": null,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 699.95,
+    "compare_at": null,
+    "available": true
    }
   ],
   "current": 699.95
@@ -68146,6 +68440,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 499.95,
+    "compare_at": null,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 499.95,
     "compare_at": null,
     "available": true
@@ -69475,6 +69775,12 @@
     "price": 199.95,
     "compare_at": 249.95,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 199.95,
+    "compare_at": 249.95,
+    "available": true
    }
   ],
   "current": 199.95
@@ -70798,6 +71104,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 229.0,
+    "compare_at": null,
+    "available": false
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 229.0,
     "compare_at": null,
     "available": false
@@ -72127,6 +72439,12 @@
     "price": 299.0,
     "compare_at": null,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 299.0,
+    "compare_at": null,
+    "available": true
    }
   ],
   "current": 299.0
@@ -73450,6 +73768,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 399.0,
+    "compare_at": null,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 399.0,
     "compare_at": null,
     "available": true
@@ -74779,6 +75103,12 @@
     "price": 329.0,
     "compare_at": null,
     "available": false
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 329.0,
+    "compare_at": null,
+    "available": false
    }
   ],
   "current": 329.0
@@ -76102,6 +76432,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 399.95,
+    "compare_at": 399.95,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 399.95,
     "compare_at": 399.95,
     "available": true
@@ -77431,6 +77767,12 @@
     "price": 599.95,
     "compare_at": 599.95,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 599.95,
+    "compare_at": 599.95,
+    "available": true
    }
   ],
   "current": 599.95
@@ -78754,6 +79096,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 299.95,
+    "compare_at": 299.95,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 299.95,
     "compare_at": 299.95,
     "available": true
@@ -80083,6 +80431,12 @@
     "price": 499.95,
     "compare_at": 499.95,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 499.95,
+    "compare_at": 499.95,
+    "available": true
    }
   ],
   "current": 499.95
@@ -81406,6 +81760,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 699.95,
+    "compare_at": 699.95,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 699.95,
     "compare_at": 699.95,
     "available": true
@@ -82735,6 +83095,12 @@
     "price": 799.95,
     "compare_at": 799.95,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 799.95,
+    "compare_at": 799.95,
+    "available": true
    }
   ],
   "current": 799.95
@@ -84058,6 +84424,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 799.95,
+    "compare_at": 999.95,
+    "available": false
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 799.95,
     "compare_at": 999.95,
     "available": false
@@ -85387,6 +85759,12 @@
     "price": 499.95,
     "compare_at": 699.95,
     "available": false
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 499.95,
+    "compare_at": 699.95,
+    "available": false
    }
   ],
   "current": 499.95
@@ -86710,6 +87088,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 549.95,
+    "compare_at": 749.95,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 549.95,
     "compare_at": 749.95,
     "available": true
@@ -88039,6 +88423,12 @@
     "price": 299.95,
     "compare_at": 299.95,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 299.95,
+    "compare_at": 299.95,
+    "available": true
    }
   ],
   "current": 299.95
@@ -89362,6 +89752,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 399.95,
+    "compare_at": 399.95,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 399.95,
     "compare_at": 399.95,
     "available": true
@@ -90691,6 +91087,12 @@
     "price": 399.95,
     "compare_at": 399.95,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 399.95,
+    "compare_at": 399.95,
+    "available": true
    }
   ],
   "current": 399.95
@@ -92014,6 +92416,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 499.0,
+    "compare_at": 699.0,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 499.0,
     "compare_at": 699.0,
     "available": true
@@ -93343,6 +93751,12 @@
     "price": 229.0,
     "compare_at": 349.0,
     "available": false
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 229.0,
+    "compare_at": 349.0,
+    "available": false
    }
   ],
   "current": 229.0
@@ -94666,6 +95080,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 499.0,
+    "compare_at": 549.0,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 499.0,
     "compare_at": 549.0,
     "available": true
@@ -95995,6 +96415,12 @@
     "price": 749.0,
     "compare_at": 849.0,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 749.0,
+    "compare_at": 849.0,
+    "available": true
    }
   ],
   "current": 749.0
@@ -97318,6 +97744,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 249.0,
+    "compare_at": 269.0,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 249.0,
     "compare_at": 269.0,
     "available": true
@@ -98647,6 +99079,12 @@
     "price": 1099.0,
     "compare_at": 1199.0,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 1099.0,
+    "compare_at": 1199.0,
+    "available": true
    }
   ],
   "current": 1099.0
@@ -99880,6 +100318,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 299.95,
+    "compare_at": null,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 299.95,
     "compare_at": null,
     "available": true
@@ -101119,6 +101563,12 @@
     "price": 1849.99,
     "compare_at": 2399.99,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 1849.99,
+    "compare_at": 2399.99,
+    "available": true
    }
   ],
   "current": 1849.99
@@ -102352,6 +102802,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 849.95,
+    "compare_at": 849.95,
+    "available": false
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 849.95,
     "compare_at": 849.95,
     "available": false
@@ -103591,6 +104047,12 @@
     "price": 299.95,
     "compare_at": 299.95,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 299.95,
+    "compare_at": 299.95,
+    "available": true
    }
   ],
   "current": 299.95
@@ -104824,6 +105286,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 1995.0,
+    "compare_at": 2195.0,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 1995.0,
     "compare_at": 2195.0,
     "available": true
@@ -106063,6 +106531,12 @@
     "price": 1699.95,
     "compare_at": null,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 1699.95,
+    "compare_at": null,
+    "available": true
    }
   ],
   "current": 1699.95
@@ -107296,6 +107770,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 1799.95,
+    "compare_at": 1799.95,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 1799.95,
     "compare_at": 1799.95,
     "available": true
@@ -108535,6 +109015,12 @@
     "price": 1799.0,
     "compare_at": 1799.0,
     "available": false
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 1799.0,
+    "compare_at": 1799.0,
+    "available": false
    }
   ],
   "current": 1799.0
@@ -109768,6 +110254,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 1635.0,
+    "compare_at": null,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 1635.0,
     "compare_at": null,
     "available": true
@@ -111007,6 +111499,12 @@
     "price": 199.95,
     "compare_at": null,
     "available": false
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 199.95,
+    "compare_at": null,
+    "available": false
    }
   ],
   "current": 199.95
@@ -112240,6 +112738,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 1595.0,
+    "compare_at": null,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 1595.0,
     "compare_at": null,
     "available": true
@@ -113479,6 +113983,12 @@
     "price": 199.95,
     "compare_at": 199.95,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 199.95,
+    "compare_at": 199.95,
+    "available": true
    }
   ],
   "current": 199.95
@@ -114712,6 +115222,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 799.0,
+    "compare_at": 799.0,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 799.0,
     "compare_at": 799.0,
     "available": true
@@ -115951,6 +116467,12 @@
     "price": 149.95,
     "compare_at": 149.95,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 149.95,
+    "compare_at": 149.95,
+    "available": true
    }
   ],
   "current": 149.95
@@ -117184,6 +117706,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 44.99,
+    "compare_at": 44.99,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 44.99,
     "compare_at": 44.99,
     "available": true
@@ -118423,6 +118951,12 @@
     "price": 165.0,
     "compare_at": null,
     "available": false
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 165.0,
+    "compare_at": null,
+    "available": false
    }
   ],
   "current": 165.0
@@ -119620,6 +120154,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 20.0,
+    "compare_at": 20.0,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 20.0,
     "compare_at": 20.0,
     "available": true
@@ -120823,6 +121363,12 @@
     "price": 23.5,
     "compare_at": null,
     "available": false
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 23.5,
+    "compare_at": null,
+    "available": false
    }
   ],
   "current": 23.5
@@ -122020,6 +122566,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 20.0,
+    "compare_at": null,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 20.0,
     "compare_at": null,
     "available": true
@@ -123223,6 +123775,12 @@
     "price": 16.8,
     "compare_at": null,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 16.8,
+    "compare_at": null,
+    "available": true
    }
   ],
   "current": 16.8
@@ -124420,6 +124978,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 32.0,
+    "compare_at": 40.0,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 32.0,
     "compare_at": 40.0,
     "available": true
@@ -125623,6 +126187,12 @@
     "price": 68.0,
     "compare_at": null,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 68.0,
+    "compare_at": null,
+    "available": true
    }
   ],
   "current": 68.0
@@ -126820,6 +127390,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 11.95,
+    "compare_at": null,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 11.95,
     "compare_at": null,
     "available": true
@@ -128023,6 +128599,12 @@
     "price": 10.45,
     "compare_at": null,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 10.45,
+    "compare_at": null,
+    "available": true
    }
   ],
   "current": 10.45
@@ -129220,6 +129802,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 22.0,
+    "compare_at": 22.0,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 22.0,
     "compare_at": 22.0,
     "available": true
@@ -130423,6 +131011,12 @@
     "price": 16.95,
     "compare_at": null,
     "available": false
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 16.95,
+    "compare_at": null,
+    "available": false
    }
   ],
   "current": 16.95
@@ -131620,6 +132214,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 29.95,
+    "compare_at": null,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 29.95,
     "compare_at": null,
     "available": true
@@ -132823,6 +133423,12 @@
     "price": 5.99,
     "compare_at": null,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 5.99,
+    "compare_at": null,
+    "available": true
    }
   ],
   "current": 5.99
@@ -134020,6 +134626,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 26.95,
+    "compare_at": null,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 26.95,
     "compare_at": null,
     "available": true
@@ -135223,6 +135835,12 @@
     "price": 21.99,
     "compare_at": null,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 21.99,
+    "compare_at": null,
+    "available": true
    }
   ],
   "current": 21.99
@@ -136420,6 +137038,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 29.95,
+    "compare_at": 29.95,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 29.95,
     "compare_at": 29.95,
     "available": true
@@ -137623,6 +138247,12 @@
     "price": 30.07,
     "compare_at": 35.38,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 30.07,
+    "compare_at": 35.38,
+    "available": true
    }
   ],
   "current": 30.07
@@ -138814,6 +139444,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 28.95,
+    "compare_at": 23.95,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 28.95,
     "compare_at": 23.95,
     "available": true
@@ -140011,6 +140647,12 @@
     "price": 39.95,
     "compare_at": 39.95,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 39.95,
+    "compare_at": 39.95,
+    "available": true
    }
   ],
   "current": 39.95
@@ -141202,6 +141844,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 28.0,
+    "compare_at": 37.5,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 28.0,
     "compare_at": 37.5,
     "available": true
@@ -142399,6 +143047,12 @@
     "price": 45.0,
     "compare_at": null,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 45.0,
+    "compare_at": null,
+    "available": true
    }
   ],
   "current": 45.0
@@ -143590,6 +144244,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 25.46,
+    "compare_at": 29.95,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 25.46,
     "compare_at": 29.95,
     "available": true
@@ -144787,6 +145447,12 @@
     "price": 40.0,
     "compare_at": null,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 40.0,
+    "compare_at": null,
+    "available": true
    }
   ],
   "current": 40.0
@@ -145978,6 +146644,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 29.95,
+    "compare_at": 29.95,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 29.95,
     "compare_at": 29.95,
     "available": true
@@ -147175,6 +147847,12 @@
     "price": 29.0,
     "compare_at": null,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 29.0,
+    "compare_at": null,
+    "available": true
    }
   ],
   "current": 29.0
@@ -147739,6 +148417,12 @@
     "price": 749.99,
     "compare_at": null,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 749.99,
+    "compare_at": null,
+    "available": true
    }
   ],
   "current": 749.99
@@ -148282,6 +148966,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 499.95,
+    "compare_at": null,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 499.95,
     "compare_at": null,
     "available": true
@@ -148903,9 +149593,15 @@
     "price": 630.0,
     "compare_at": null,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 529.0,
+    "compare_at": null,
+    "available": true
    }
   ],
-  "current": 630.0
+  "current": 529.0
  },
  "https://www.amazon.com/dp/B0D96XT9BF": {
   "title": "De'Longhi Magnifica Start Automatic Espresso Machine, Milk Frother, Black",
@@ -149452,6 +150148,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 499.95,
+    "compare_at": null,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 499.95,
     "compare_at": null,
     "available": true
@@ -150010,6 +150712,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 229.0,
+    "compare_at": null,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 229.0,
     "compare_at": null,
     "available": true
@@ -150628,6 +151336,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 389.0,
+    "compare_at": null,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 389.0,
     "compare_at": null,
     "available": true
@@ -151741,6 +152455,12 @@
     "price": 1999.95,
     "compare_at": 1999.95,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 1999.95,
+    "compare_at": 1999.95,
+    "available": true
    }
   ],
   "current": 1999.95
@@ -152848,6 +153568,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 1799.95,
+    "compare_at": 1999.95,
+    "available": false
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 1799.95,
     "compare_at": 1999.95,
     "available": false
@@ -153961,6 +154687,12 @@
     "price": 599.95,
     "compare_at": 599.95,
     "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
+    "price": 599.95,
+    "compare_at": 599.95,
+    "available": true
    }
   ],
   "current": 599.95
@@ -155068,6 +155800,12 @@
    },
    {
     "t": "2026-12-26T14:56:52Z",
+    "price": 1499.95,
+    "compare_at": null,
+    "available": true
+   },
+   {
+    "t": "2026-12-26T19:27:10Z",
     "price": 1499.95,
     "compare_at": null,
     "available": true
