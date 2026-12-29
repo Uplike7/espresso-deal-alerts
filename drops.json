@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-29T04:42:11.992770Z",
+ "generated_at": "2026-12-29T13:39:54.853469Z",
  "drops": [
   {
    "slug": "philips-3200-series-fully-automatic-espresso-machine-lattego-milk-frother-5-coff",
    "title": "Philips 3200 Series Fully Automatic Espresso Machine, LatteGo Milk Frother, 5 Coffee Varieties, Intuitive Touch Display, 100% Ceramic Grinder, AquaClean Filter, My Coffee Choice, Black (EP3241/54)",
    "retailer": "Amazon",
    "retailer_url": "https://www.amazon.com/dp/B07VFY4MXM?tag=espressodeala-20",
-   "old_price": 629.99,
-   "new_price": 629.54,
+   "old_price": 630.0,
+   "new_price": 629.23,
    "currency": "USD",
-   "dropped_on": "2026-12-28"
+   "dropped_on": "2026-12-29"
   },
   {
    "slug": "rocket-espresso-r58-tune-espresso-machine",
@@ -98,16 +98,6 @@
    "retailer_url": "https://www.wholelattelove.com/products/ecm-mechanika-max-ii",
    "old_price": 2499.0,
    "new_price": 2399.0,
-   "currency": "USD",
-   "dropped_on": "2026-12-22"
-  },
-  {
-   "slug": "ninja-luxe-caf-premier-3-in-1-espresso-machine-stainless-steel-es601",
-   "title": "Ninja\u00ae Luxe Caf\u00e9 Premier 3-in-1 Espresso Machine, Stainless Steel, ES601",
-   "retailer": "Amazon",
-   "retailer_url": "https://www.amazon.com/dp/B0D45PK5V4?tag=espressodeala-20",
-   "old_price": 499.99,
-   "new_price": 499.95,
    "currency": "USD",
    "dropped_on": "2026-12-22"
   }
