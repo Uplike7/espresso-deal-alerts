@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T21:18:14.044115Z",
+ "generated_at": "2026-12-30T01:59:20.018316Z",
  "drops": [
   {
    "slug": "philips-3200-series-fully-automatic-espresso-machine-lattego-milk-frother-5-coff",
@@ -90,16 +90,6 @@
    "new_price": 25.46,
    "currency": "CAD",
    "dropped_on": "2026-12-23"
-  },
-  {
-   "slug": "ecm-mechanika-max-ii",
-   "title": "ECM Mechanika Max II",
-   "retailer": "Whole Latte Love",
-   "retailer_url": "https://www.wholelattelove.com/products/ecm-mechanika-max-ii",
-   "old_price": 2499.0,
-   "new_price": 2399.0,
-   "currency": "USD",
-   "dropped_on": "2026-12-22"
   }
  ]
 }
